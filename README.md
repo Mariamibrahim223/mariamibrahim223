@@ -11,5 +11,5 @@
 
 ## Currently
 
-- ∂ Writing up my M.Sc. thesis.
-- ◌ Working toward publications and mentoring students.
+- Writing up my M.Sc. thesis.
+- Working toward publications and mentoring students.
