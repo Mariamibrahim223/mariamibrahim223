@@ -1,16 +1,41 @@
-## Hi there 👋
+<h1 align="center">∇²Φ = 4πGρ</h1>
 
-<!--
-**Mariamibrahim223/mariamibrahim223** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <b>Mariam Ibrahim</b> · Physicist<br>
+  Astrophysics ☉ Plasma Physics ☉ Nonlinear Waves
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## ☉ About
+
+- ✦ Theoretical and computational physicist, interested in astrophysical and space plasmas
+- ∿ Research on nonlinear waves and solitons in auroral plasmas
+- ∇ M.Sc. in Theoretical Physics, Alexandria University
+- ∮ Teaching Assistant, Faculty of Science, Alexandria University
+
+## ✦ Research Interests
+
+- ⊙ Space and auroral plasma dynamics
+- ∿ Ion-acoustic solitons and KdV-type evolution equations
+- ✺ Gravitational instability and collective plasma behavior
+- ◐ General relativity and compact objects
+
+## ∑ Methods
+
+| Analytic | Numerical |
+|---|---|
+| Reductive perturbation theory | Particle-in-cell (PIC) simulations |
+| KdV-type evolution equations | Pseudo-spectral solvers |
+| Pseudopotential analysis | Test-particle integration |
+
+## ⌘ Toolbox
+
+`Python` · `Jupyter` · `NumPy` · `SciPy` · `Matplotlib` · `LaTeX`
+
+## ⟡ Currently
+
+- ∂ Writing up my M.Sc. thesis.
+- ◌ Working toward publications and mentoring students.
+
+<p align="center"><sub>E = mc² · F = GMm/r² · ω² = k²c_s²</sub></p>
